@@ -14,7 +14,7 @@
 
 ```groovy
 maven {
-    url "https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/master/android/maven"
+    url "https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/v1.0.0/android/maven"
 }
 ```
 
@@ -29,7 +29,9 @@ implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
 ## iOS
 
 ```ruby
-pod 'OSHuikangRingSDK', '1.0.0'
+pod 'OSHuikangRingSDK',
+    :git => 'https://gitee.com/osaiyoyou/huikang-ring-native-sdk.git',
+    :tag => 'v1.0.0'
 ```
 
 `OSHuikangRingSDK` 聚合了仓库 `ios/Frameworks` 中的全部惠康 iOS SDK Framework。
@@ -46,7 +48,7 @@ Android UTS 插件的 `config.json`：
   "minSdkVersion": 24,
   "project": {
     "repositories": [
-      "maven { url 'https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/master/android/maven' }"
+      "maven { url 'https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/v1.0.0/android/maven' }"
     ]
   }
 }
@@ -71,7 +73,10 @@ iOS UTS 插件的 `config.json`：
   "dependencies-pods": [
     {
       "name": "OSHuikangRingSDK",
-      "version": "1.0.0"
+      "repo": {
+        "git": "https://gitee.com/osaiyoyou/huikang-ring-native-sdk.git",
+        "tag": "v1.0.0"
+      }
     }
   ],
   "deploymentTarget": "12.0",
