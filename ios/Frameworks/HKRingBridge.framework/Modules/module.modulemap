@@ -1,0 +1,5 @@
+framework module HKRingBridge {
+  umbrella header "HKRingBridge.h"
+  export *
+  module * { export * }
+}
