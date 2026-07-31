@@ -1,0 +1,17 @@
+rootProject.name = 'huikang-ring-native-sdk'
+
+def modules = [
+    'bmp-convert' : '1.6.0.10604',
+    'jl-watch'    : '1.13.1.11214',
+    'abpartool'   : '1.0.0',
+    'jl-bt-ota'   : '1.10.0.10931',
+    'jl-rcsp'     : '0.7.2.527',
+    'vpbluetooth' : '1.20.0',
+    'vpprotocol'  : '2.3.73.15'
+]
+
+modules.each { artifactId, artifactVersion ->
+    include(":${artifactId}")
+    project(":${artifactId}").projectDir =
+        file("android/maven/com/osaiyoyou/huikang/${artifactId}/${artifactVersion}")
+}

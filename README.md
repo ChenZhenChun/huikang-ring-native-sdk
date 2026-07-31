@@ -4,27 +4,40 @@
 
 ## 版本
 
-- 聚合 SDK：`1.0.0`
+- Gitee Raw 聚合 SDK：`1.0.0`
+- JitPack 聚合 SDK：`v1.0.1`
 - Android 最低版本：API 24
 - iOS 最低版本：iOS 12.0
 
 ## Android
 
-在项目仓库列表中加入：
+推荐通过 JitPack 使用。JitPack 从本 Gitee 仓库构建并通过 CDN 提供 Maven 制品：
 
 ```groovy
 maven {
-    url "https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/v1.0.0/android/maven"
+    url "https://jitpack.io"
+    content {
+        includeGroupByRegex "com\\.gitee\\.osaiyoyou.*"
+    }
 }
 ```
 
 然后添加聚合依赖：
 
 ```groovy
-implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
+implementation "com.gitee.osaiyoyou:huikang-ring-native-sdk:v1.0.1"
 ```
 
 聚合依赖会传递引入仓库内的全部惠康 Android SDK AAR。
+
+Gitee Raw Maven 地址仍保留，适合本地或备用使用：
+
+```groovy
+maven {
+    url "https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/v1.0.0/android/maven"
+}
+implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
+```
 
 ## iOS
 
@@ -43,12 +56,12 @@ Android UTS 插件的 `config.json`：
 ```json
 {
   "dependencies": [
-    "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
+    "com.gitee.osaiyoyou:huikang-ring-native-sdk:v1.0.1"
   ],
   "minSdkVersion": 24,
   "project": {
     "repositories": [
-      "maven { url 'https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/v1.0.0/android/maven' }"
+      "maven { url 'https://jitpack.io'; content { includeGroupByRegex 'com\\\\.gitee\\\\.osaiyoyou.*' } }"
     ]
   }
 }

@@ -1,0 +1,78 @@
+plugins {
+    id 'base'
+    id 'maven-publish'
+}
+
+group = 'com.gitee.osaiyoyou'
+version = System.getenv('VERSION') ?: 'v1.0.1'
+
+def moduleVersions = [
+    'bmp-convert' : '1.6.0.10604',
+    'jl-watch'    : '1.13.1.11214',
+    'abpartool'   : '1.0.0',
+    'jl-bt-ota'   : '1.10.0.10931',
+    'jl-rcsp'     : '0.7.2.527',
+    'vpbluetooth' : '1.20.0',
+    'vpprotocol'  : '2.3.73.15'
+]
+
+subprojects {
+    apply plugin: 'base'
+    apply plugin: 'maven-publish'
+
+    group = "${rootProject.group}.${rootProject.name}"
+    version = rootProject.version
+
+    def binaryVersion = moduleVersions[project.name]
+    def binaryFile = file("${project.name}-${binaryVersion}.aar")
+
+    publishing {
+        publications {
+            release(MavenPublication) {
+                artifact(binaryFile) {
+                    extension = 'aar'
+                }
+                pom {
+                    name = project.name
+                    description = "Prebuilt Huikang Android SDK module ${project.name}"
+                    packaging = 'aar'
+                }
+            }
+        }
+    }
+}
+
+publishing {
+    publications {
+        sdk(MavenPublication) {
+            artifactId = rootProject.name
+            pom {
+                name = 'Huikang Ring Android SDK'
+                description = 'Aggregator for Huikang smart ring Android binary dependencies.'
+                packaging = 'pom'
+                withXml {
+                    def dependenciesNode = asNode().appendNode('dependencies')
+
+                    moduleVersions.keySet().each { moduleName ->
+                        def dependencyNode = dependenciesNode.appendNode('dependency')
+                        dependencyNode.appendNode('groupId', "${project.group}.${rootProject.name}")
+                        dependencyNode.appendNode('artifactId', moduleName)
+                        dependencyNode.appendNode('version', project.version)
+                    }
+
+                    [
+                        ['androidx.localbroadcastmanager', 'localbroadcastmanager', '1.1.0'],
+                        ['no.nordicsemi.android', 'mcumgr-core', '2.7.4'],
+                        ['no.nordicsemi.android', 'mcumgr-ble', '2.7.4'],
+                        ['no.nordicsemi.android.support.v18', 'scanner', '1.4.2']
+                    ].each { external ->
+                        def dependencyNode = dependenciesNode.appendNode('dependency')
+                        dependencyNode.appendNode('groupId', external[0])
+                        dependencyNode.appendNode('artifactId', external[1])
+                        dependencyNode.appendNode('version', external[2])
+                    }
+                }
+            }
+        }
+    }
+}
