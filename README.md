@@ -5,7 +5,7 @@
 ## 版本
 
 - Gitee Raw 聚合 SDK：`1.0.0`
-- JitPack 聚合 SDK：`v1.0.1`
+- JitPack 聚合 SDK：`1.0.1`（对应 Git 标签 `v1.0.1`）
 - Android 最低版本：API 24
 - iOS 最低版本：iOS 12.0
 
@@ -25,7 +25,11 @@ maven {
 然后添加聚合依赖：
 
 ```groovy
-implementation "com.gitee.osaiyoyou:huikang-ring-native-sdk:v1.0.1"
+implementation "com.gitee.osaiyoyou:huikang-ring-native-sdk:1.0.1"
+implementation "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0"
+implementation "no.nordicsemi.android:mcumgr-core:2.7.4"
+implementation "no.nordicsemi.android:mcumgr-ble:2.7.4"
+implementation "no.nordicsemi.android.support.v18:scanner:1.4.2"
 ```
 
 聚合依赖会传递引入仓库内的全部惠康 Android SDK AAR。
@@ -56,7 +60,11 @@ Android UTS 插件的 `config.json`：
 ```json
 {
   "dependencies": [
-    "com.gitee.osaiyoyou:huikang-ring-native-sdk:v1.0.1"
+    "com.gitee.osaiyoyou:huikang-ring-native-sdk:1.0.1",
+    "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0",
+    "no.nordicsemi.android:mcumgr-core:2.7.4",
+    "no.nordicsemi.android:mcumgr-ble:2.7.4",
+    "no.nordicsemi.android.support.v18:scanner:1.4.2"
   ],
   "minSdkVersion": 24,
   "project": {
