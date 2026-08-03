@@ -5,7 +5,7 @@
 ## 版本
 
 - GitHub Raw 聚合 SDK：`1.0.0`
-- JitPack 聚合 SDK：`v1.0.1`（对应 Git 标签 `v1.0.1`）
+- JitPack 聚合 SDK：`v1.0.2`（对应 Git 标签 `v1.0.2`）
 - iOS CocoaPods 聚合 SDK：`v1.0.2`
 - Android 最低版本：API 24
 - iOS 最低版本：iOS 12.0
@@ -26,7 +26,7 @@ maven {
 然后添加聚合依赖：
 
 ```groovy
-implementation "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.1"
+implementation "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.2"
 implementation "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0"
 implementation "no.nordicsemi.android:mcumgr-core:2.7.4"
 implementation "no.nordicsemi.android:mcumgr-ble:2.7.4"
@@ -61,7 +61,7 @@ Android UTS 插件的 `config.json`：
 ```json
 {
   "dependencies": [
-    "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.1",
+    "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.2",
     "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0",
     "no.nordicsemi.android:mcumgr-core:2.7.4",
     "no.nordicsemi.android:mcumgr-ble:2.7.4",
