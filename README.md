@@ -6,6 +6,7 @@
 
 - GitHub Raw 聚合 SDK：`1.0.0`
 - JitPack 聚合 SDK：`v1.0.1`（对应 Git 标签 `v1.0.1`）
+- iOS CocoaPods 聚合 SDK：`v1.0.2`
 - Android 最低版本：API 24
 - iOS 最低版本：iOS 12.0
 
@@ -48,7 +49,7 @@ implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
 ```ruby
 pod 'OSHuikangRingSDK',
     :git => 'https://github.com/ChenZhenChun/huikang-ring-native-sdk.git',
-    :tag => 'v1.0.0'
+    :tag => 'v1.0.2'
 ```
 
 `OSHuikangRingSDK` 聚合了仓库 `ios/Frameworks` 中的全部惠康 iOS SDK Framework。
@@ -96,7 +97,7 @@ iOS UTS 插件的 `config.json`：
       "name": "OSHuikangRingSDK",
       "repo": {
         "git": "https://github.com/ChenZhenChun/huikang-ring-native-sdk.git",
-        "tag": "v1.0.0"
+        "tag": "v1.0.2"
       }
     }
   ],
