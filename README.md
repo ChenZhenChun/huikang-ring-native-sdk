@@ -4,20 +4,20 @@
 
 ## 版本
 
-- Gitee Raw 聚合 SDK：`1.0.0`
-- JitPack 聚合 SDK：`1.0.1`（对应 Git 标签 `v1.0.1`）
+- GitHub Raw 聚合 SDK：`1.0.0`
+- JitPack 聚合 SDK：`v1.0.1`（对应 Git 标签 `v1.0.1`）
 - Android 最低版本：API 24
 - iOS 最低版本：iOS 12.0
 
 ## Android
 
-推荐通过 JitPack 使用。JitPack 从本 Gitee 仓库构建并通过 CDN 提供 Maven 制品：
+推荐通过 JitPack 使用。JitPack 从本 GitHub 仓库构建并通过 CDN 提供 Maven 制品：
 
 ```groovy
 maven {
     url "https://jitpack.io"
     content {
-        includeGroupByRegex "com\\.gitee\\.osaiyoyou.*"
+        includeGroupByRegex "com\\.github\\.ChenZhenChun.*"
     }
 }
 ```
@@ -25,7 +25,7 @@ maven {
 然后添加聚合依赖：
 
 ```groovy
-implementation "com.gitee.osaiyoyou:huikang-ring-native-sdk:1.0.1"
+implementation "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.1"
 implementation "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0"
 implementation "no.nordicsemi.android:mcumgr-core:2.7.4"
 implementation "no.nordicsemi.android:mcumgr-ble:2.7.4"
@@ -34,11 +34,11 @@ implementation "no.nordicsemi.android.support.v18:scanner:1.4.2"
 
 聚合依赖会传递引入仓库内的全部惠康 Android SDK AAR。
 
-Gitee Raw Maven 地址仍保留，适合本地或备用使用：
+GitHub Raw Maven 地址仍保留，适合本地或备用使用：
 
 ```groovy
 maven {
-    url "https://gitee.com/osaiyoyou/huikang-ring-native-sdk/raw/v1.0.0/android/maven"
+    url "https://raw.githubusercontent.com/ChenZhenChun/huikang-ring-native-sdk/v1.0.0/android/maven"
 }
 implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
 ```
@@ -47,7 +47,7 @@ implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
 
 ```ruby
 pod 'OSHuikangRingSDK',
-    :git => 'https://gitee.com/osaiyoyou/huikang-ring-native-sdk.git',
+    :git => 'https://github.com/ChenZhenChun/huikang-ring-native-sdk.git',
     :tag => 'v1.0.0'
 ```
 
@@ -60,7 +60,7 @@ Android UTS 插件的 `config.json`：
 ```json
 {
   "dependencies": [
-    "com.gitee.osaiyoyou:huikang-ring-native-sdk:1.0.1",
+    "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.1",
     "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0",
     "no.nordicsemi.android:mcumgr-core:2.7.4",
     "no.nordicsemi.android:mcumgr-ble:2.7.4",
@@ -69,7 +69,7 @@ Android UTS 插件的 `config.json`：
   "minSdkVersion": 24,
   "project": {
     "repositories": [
-      "maven { url 'https://jitpack.io'; content { includeGroupByRegex 'com\\\\.gitee\\\\.osaiyoyou.*' } }"
+      "maven { url 'https://jitpack.io'; content { includeGroupByRegex 'com\\\\.github\\\\.ChenZhenChun.*' } }"
     ]
   }
 }
@@ -95,7 +95,7 @@ iOS UTS 插件的 `config.json`：
     {
       "name": "OSHuikangRingSDK",
       "repo": {
-        "git": "https://gitee.com/osaiyoyou/huikang-ring-native-sdk.git",
+        "git": "https://github.com/ChenZhenChun/huikang-ring-native-sdk.git",
         "tag": "v1.0.0"
       }
     }
