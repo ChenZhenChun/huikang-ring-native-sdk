@@ -5,8 +5,8 @@
 ## 版本
 
 - GitHub Raw 聚合 SDK：`1.0.0`
-- JitPack 聚合 SDK：`v1.0.2`（对应 Git 标签 `v1.0.2`）
-- iOS CocoaPods 聚合 SDK：`v1.0.2`
+- JitPack 聚合 SDK：`v1.0.3`（对应 Git 标签 `v1.0.3`）
+- iOS CocoaPods 聚合 SDK：`v1.0.3`
 - Android 最低版本：API 24
 - iOS 最低版本：iOS 12.0
 
@@ -26,7 +26,7 @@ maven {
 然后添加聚合依赖：
 
 ```groovy
-implementation "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.2"
+implementation "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.3"
 implementation "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0"
 implementation "no.nordicsemi.android:mcumgr-core:2.7.4"
 implementation "no.nordicsemi.android:mcumgr-ble:2.7.4"
@@ -49,7 +49,7 @@ implementation "com.osaiyoyou.huikang:huikang-ring-sdk:1.0.0"
 ```ruby
 pod 'OSHuikangRingSDK',
     :git => 'https://github.com/ChenZhenChun/huikang-ring-native-sdk.git',
-    :tag => 'v1.0.2'
+    :tag => 'v1.0.3'
 ```
 
 `OSHuikangRingSDK` 聚合了仓库 `ios/Frameworks` 中的全部惠康 iOS SDK Framework。
@@ -61,7 +61,7 @@ Android UTS 插件的 `config.json`：
 ```json
 {
   "dependencies": [
-    "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.2",
+    "com.github.ChenZhenChun:huikang-ring-native-sdk:v1.0.3",
     "androidx.localbroadcastmanager:localbroadcastmanager:1.1.0",
     "no.nordicsemi.android:mcumgr-core:2.7.4",
     "no.nordicsemi.android:mcumgr-ble:2.7.4",
@@ -97,7 +97,7 @@ iOS UTS 插件的 `config.json`：
       "name": "OSHuikangRingSDK",
       "repo": {
         "git": "https://github.com/ChenZhenChun/huikang-ring-native-sdk.git",
-        "tag": "v1.0.2"
+        "tag": "v1.0.3"
       }
     }
   ],
