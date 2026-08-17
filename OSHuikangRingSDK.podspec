@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name                  = 'OSHuikangRingSDK'
-  s.version               = '1.0.3'
+  s.version               = '1.0.4'
   s.summary               = 'Huikang smart ring native SDK binary dependencies.'
   s.description           = 'Binary SDK bundle used by the Huikang smart ring UTS plugin.'
   s.homepage              = 'https://github.com/ChenZhenChun/huikang-ring-native-sdk'
