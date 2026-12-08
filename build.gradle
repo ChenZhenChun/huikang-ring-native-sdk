@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'com.gitee.osaiyoyou'
-version = System.getenv('VERSION') ?: 'v1.0.1'
+version = System.getenv('VERSION') ?: 'v1.0.5'
 
 def moduleVersions = [
     'bmp-convert' : '1.6.0.10604',
@@ -13,7 +13,8 @@ def moduleVersions = [
     'jl-bt-ota'   : '1.10.0.10931',
     'jl-rcsp'     : '0.7.2.527',
     'vpbluetooth' : '1.20.0',
-    'vpprotocol'  : '2.3.73.15'
+    'vpprotocol'  : '2.3.73.15',
+    'ecg-native'  : '2.3.73.15'
 ]
 
 subprojects {

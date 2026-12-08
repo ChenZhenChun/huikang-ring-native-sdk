@@ -7,7 +7,8 @@ def modules = [
     'jl-bt-ota'   : '1.10.0.10931',
     'jl-rcsp'     : '0.7.2.527',
     'vpbluetooth' : '1.20.0',
-    'vpprotocol'  : '2.3.73.15'
+    'vpprotocol'  : '2.3.73.15',
+    'ecg-native'  : '2.3.73.15'
 ]
 
 modules.each { artifactId, artifactVersion ->
